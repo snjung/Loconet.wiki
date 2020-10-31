@@ -1,0 +1,5 @@
+Original-Dokumentation von Digitrax:
+[PDF-Dokument](https://wiki.rocrail.net/lib/exe/fetch.php?media=loconet:loconetpersonaledition.pdf)
+
+Dieselbe Inforamtion auf der Rocrail-Seite in besser lesbarer Form:
+[Rocrail Homepage](https://wiki.rocrail.net/doku.php?id=loconet:ln-pe-de)
