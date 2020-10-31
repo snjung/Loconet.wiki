@@ -6,3 +6,6 @@ Dieselbe Inforamtion auf der Rocrail-Seite in besser lesbarer Form:
 
 Powerpoint-Präsentation mit Detailinformationen zum Loconet-Protokollstandard
 [Powerpoint](http://fremodcc.sourceforge.net/loconet/loconet.ppt)
+
+Umfangreiche Information zum Loconet-Standard im DCC-Wiki:
+[DCC-Wiki](https://dccwiki.com/LocoNet)
