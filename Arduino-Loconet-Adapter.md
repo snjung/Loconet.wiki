@@ -10,6 +10,11 @@
 Die Eisenbahnfreunde99 e.V. haben eine nette Platine entwickelt. Bilder der Platine und des Layout und umfangreiche Bechreibung vorhanden:
 [Homepage](http://www.eisenbahnfreunde99.de/technik/elektronik/76-loconet)
 
+**FREMO - Freundeskreis Europäischer Modellbahner e.V.**
+Der FREMO hat den FremoLNShield entwickelt. Es ist ein Shield für den Arduino UNO
+Informationen zum Einsatz: [Homepage](http://loconetovertcp.sourceforge.net/Interface/LocoLinx-UNO-FremoLNShield/)
+Informationen zur Platine: [Homepage](http://nh-finescale.nl/fremo/dcc/fremo-ln-shield/FremoLNShield.html)
+
 **Philipp Gathrow**
 Informationen von Philipp Gathow, auf die sich viele Projekte beziehen
 [Homepage](http://pgahtow.de/wiki/index.php?title=Loconet)
