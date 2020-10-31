@@ -3,3 +3,6 @@ Original-Dokumentation von Digitrax:
 
 Dieselbe Inforamtion auf der Rocrail-Seite in besser lesbarer Form:
 [Rocrail Homepage](https://wiki.rocrail.net/doku.php?id=loconet:ln-pe-de)
+
+Powerpoint-Präsentation mit Detailinformationen zum Loconet-Protokollstandard
+[Powerpoint](http://fremodcc.sourceforge.net/loconet/loconet.ppt)
