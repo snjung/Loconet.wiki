@@ -1,1 +1,17 @@
 Verschiedene Projekte und Lösungen von Arduino-unterstützen Loconet-Adaptern:
+
+Die Eisenbahnfreunde99 e.V. haben eine nette Platine entwickelt. Bilder der Platine und des Layout und umfangreiche Bechreibung vorhanden:
+[Homepage](http://www.eisenbahnfreunde99.de/technik/elektronik/76-loconet)
+
+Informationen von Philipp Gathow, auf die sich viele Projekte beziehen
+[Homepage](http://pgahtow.de/wiki/index.php?title=Loconet)
+
+Informationen zum Interface mit Schaltplan vom Autor der Arduino-Loconet-Bibliothek:
+Das Github-Repository wurde
+[Homepage](https://mrrwa.org/loconet-interface/)
+[Github-Repository](https://github.com/mrrwa/LocoNet)
+
+Eine nette kleine Platine, die nur Loconet-Befehle empfangen kann:
+https://www.youtube.com/watch?v=3f3hlH_Vjf0
+Basiert auf der Arbeit von Geert Giebens, aber mit professionell entwickelter Platine
+[Github](https://github.com/GeertGiebens/LocoNet-12F683)
