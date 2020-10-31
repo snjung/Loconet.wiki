@@ -1,14 +1,16 @@
 # Arduino Loconet Adapter
 ## Verschiedene Projekte und Lösungen von Arduino-unterstützen Loconet-Adaptern:
 
-### Informationen von Curious T!mo
+**** Curious T!mo
 * Einführendes Video auf Youtube: [Youtube](https://www.youtube.com/watch?v=EKkzLZpOJWU&t=49s)
 * Webseite: [Homepage](https://www.curioustimo.nl)
 * Github-Repository[Github](https://github.com/Merdeka/Arduino-ModelRail)
 
+**** Eisenbahnfreunde99
 Die Eisenbahnfreunde99 e.V. haben eine nette Platine entwickelt. Bilder der Platine und des Layout und umfangreiche Bechreibung vorhanden:
 [Homepage](http://www.eisenbahnfreunde99.de/technik/elektronik/76-loconet)
 
+**** Philipp Gathrow
 Informationen von Philipp Gathow, auf die sich viele Projekte beziehen
 [Homepage](http://pgahtow.de/wiki/index.php?title=Loconet)
 
