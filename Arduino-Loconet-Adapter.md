@@ -1,0 +1,1 @@
+Verschiedene Projekte und Lösungen von Arduino-unterstützen Loconet-Adaptern:
